@@ -22,11 +22,11 @@ Participants require intermediate Python skills and some knowledge of machine le
 
 **Enrique Noriega**
 
-Enrique is a computational research scientist in the Department of Computer Science and the Data Science Institute at the University of Arizona. He specializes in developing AI applications for medical sciences and is passionate about working with deep learning models.
+[Enrique Noriega](https://www.cs.arizona.edu/person/enrique-noriega-atala) is a computational research scientist in the Department of Computer Science and the Data Science Institute at the University of Arizona. He specializes in developing AI applications for medical sciences and is passionate about working with deep learning models.
 
 **Carlos Lizárraga**
 
-Carlos is a Computational and Data Science Educator at the Data Science Institute at the University of Arizona. With a strong background in applied mathematics and physics, he focuses on applying machine learning and deep learning models to scientific research. 
+[Carlos Lizárraga](https://www.datascience.arizona.edu/person/carlos-lizarraga) is a Computational and Data Science Educator at the Data Science Institute at the University of Arizona. With a strong background in applied mathematics and physics, he focuses on applying machine learning and deep learning models to scientific research. 
 
 
 

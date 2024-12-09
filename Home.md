@@ -2,9 +2,19 @@
 
 ## _Build a LLM from Scratch_
 
-**Goal:** Replicate Sebastian Raschka's [book and code](https://github.com/rasbt/LLMs-from-scratch) 
+
+### Description 
+
 
 <img src="https://camo.githubusercontent.com/54a738f9f8e7a0d8660d69a63af04c1f74b7c3059c349c78c29e545422ea73ad/68747470733a2f2f73656261737469616e72617363686b612e636f6d2f696d616765732f4c4c4d732d66726f6d2d736372617463682d696d616765732f636f7665722e6a70673f313233" width=300> 
+
+**Goal:** Replicate Sebastian Raschka's [book and code](https://github.com/rasbt/LLMs-from-scratch) 
+
+This hands-on workshop will guide you step-by-step through building a GPT-style language model that runs on either a laptop or GPU.
+
+The workshop will begin with base model code and, without using any existing LLM libraries, guide participants through developing a text classifier and creating a chatbot. 
+
+Participants require intermediate Python skills and some knowledge of machine learning.
 
 ***
 

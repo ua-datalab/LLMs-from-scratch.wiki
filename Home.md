@@ -24,9 +24,9 @@ Carlos is a Computational and Data Science Educator at the Data Science Institut
 ***
 
 #### Schedule Spring 2025 (Jan 28th - Mar 25th)
-**Time: Thursdays 1 PM
-<br> Where:  
-<br>Zoom link:  **
+**Time: Thursdays 1 PM**
+<br>**Where: ** 
+<br>**Zoom link:  **
 
 
 | Topic | Date | Description |

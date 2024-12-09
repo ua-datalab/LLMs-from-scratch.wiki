@@ -1,6 +1,6 @@
 
 
-## _Build a LLM from Scratch_
+## Build a LLM from Scratch Workshop
 
 
 ### Description 
@@ -33,7 +33,7 @@ Carlos is a Computational and Data Science Educator at the Data Science Institut
 
 ***
 
-#### Schedule Spring 2025 (Jan 28th - Mar 25th)
+#### Schedule Spring 2025 
 
 **Time: Thursdays 1 PM**
 <br>**Where:** 
